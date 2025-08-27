@@ -1,0 +1,168 @@
+@charset "utf-8";
+.bg_rosita {
+    background-color: rgba(255,207,250,1.00);
+}
+.bg_texto {
+    color: rgba(255,255,255,1.00);
+    font-style: normal;
+    font-weight: normal;
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", serif;
+    font-size: 20px;
+}
+.bg_titulo {
+    font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", serif;
+    font-weight: bold;
+    color: #000000;
+}
+.bg_textosecundario {
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", serif;
+    font-size: 16px;
+    text-align: center;
+}
+.tamañotexto {
+    font-size: 18px;
+}
+
+.bg_centrado {
+}
+.bg_botoncolor {
+    color: #FFFFFF;
+}
+.bg_textomorado {
+    color: #9E6FC5;
+
+}
+
+
+
+.bg_subtitulo {
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", serif;
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+}
+.bg_imguno {
+    background-image: url(../images/Amanecer%20Festivo.jpg);
+}
+.bg_border {
+    border-radius: 70;
+}
+.bg_productos {
+    font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", serif;
+    font-size: 17px;
+}
+.bg_moradito {
+    background-color: #B085D3;
+}
+.bg_colorboton {
+    background-color: #B085D3;
+}
+.bg_beig {
+    background-color: #EBD9BF;
+}
+.bg_marginbottom {
+    margin-bottom: 17px;
+s}
+.bg_marginleft {
+    margin-left: 39px;
+}
+.marginbottomfooter {
+    margin-bottom: 20px;
+    padding-bottom: 0px;
+    padding-top: 0px;
+}
+.bg_textleft {
+    text-align: left;
+}
+
+.font-italic {
+    font-style: italic;
+}
+
+
+
+.bg_textologo {
+    font-style: italic;
+    font-variant: normal;
+    font-weight: normal;
+    font-size: 30px;
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", serif;
+}
+.bg_textocentrado {
+    text-align: center;
+}
+.bg_facebook {
+    
+    position: absolute;
+	bottom: 6px;
+    
+
+}
+
+.bg_insta {
+    left: 80px;
+	position: absolute;
+	bottom: 6px;
+}
+.bg_whatsapp {
+	
+	position:absolute;
+	bottom: 6px;
+	left:145px;
+
+}
+.bg_prueba {
+    background-image: url(../images/facebookblanco.png);
+    background-position: 105% 76%;
+}
+.fondo {
+    background-color: #EBD9BF;
+}
+.marginbottomnav {
+    margin-bottom: 10px;
+}
+.bg_beigsuave {
+    background-color: #E7D29E;
+}
+.lineas {
+    background-color: #EBD9BF;
+}
+.navbar navbar-expand-lg navbar-dark bg_moradito {
+	position:fixed;
+}
+.margintop  {
+    margin-top: 28px;
+
+}
+
+.margintexto {
+    margin-top: 17px;
+}
+.textocafe {
+    color: #BC8D47;
+}
+.interlineado {
+    line-height: 16px;
+}
+.margintop2 {
+    margin-bottom: 17px;
+}
+
+
+
+
+
+@media screen{
+}
+
+@media (max-width:500px){
+.row .col-lg-6.col-10.ml-1 .bg_textosecundario.tamañotexto.margintop.font-italic {
+}
+
+}
+
+@media (max-width:320px){
+}
+
+@media (max-width:670px){
+}
